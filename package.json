@@ -1,0 +1,53 @@
+{
+  "name": "@local/dsh-theme-pack",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "六套可一键切换的主题皮肤，附带缓慢漂移的氛围光效，选择会记住。",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./assets/*": "./assets/*",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "assets/*",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-theme"
+      ]
+    }
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/camik86/dsh-theme-pack.git"
+  },
+  "homepage": "https://github.com/camik86/dsh-theme-pack#readme",
+  "bugs": {
+    "url": "https://github.com/camik86/dsh-theme-pack/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh-bundle",
+    "deepseek-harness",
+    "theme",
+    "skin",
+    "wallpaper",
+    "ui"
+  ]
+}
