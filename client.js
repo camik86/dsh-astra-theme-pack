@@ -16,7 +16,7 @@
  *   光斑本身只是纯 CSS 的径向渐变 + transform 漂移，不逐帧跑 JS，也不做网络请求。
  */
 window.__ModuleLoader__.load({
-  id: '@local/dsh-theme-pack',
+  id: 'dsh-astra-theme-pack',
   factory(require) {
     const React = require('react');
     const ReactDOM = require('react-dom');
@@ -27,7 +27,7 @@ window.__ModuleLoader__.load({
     // 0. 常量
     // ════════════════════════════════════════════════════════════════
 
-    const PACKAGE_ID = '@local/dsh-theme-pack';
+    const PACKAGE_ID = 'dsh-astra-theme-pack';
     /** locale 命名空间；必须全局唯一，后面注册槽位时用得上。 */
     const NS = 'dsh-theme-pack';
     /** token 覆盖层的身份。同一个 source 重复调用会原地替换旧层，不会越叠越多。 */
@@ -112,9 +112,9 @@ window.__ModuleLoader__.load({
      */
     function assetUrl(rel) {
       if (typeof require === 'function' && typeof require.asset === 'function') {
-        return require.asset('plugins/@local/dsh-theme-pack/assets/' + rel);
+        return require.asset('plugins/dsh-astra-theme-pack/assets/' + rel);
       }
-      return '/plugins/@local/dsh-theme-pack/assets/' + rel;
+      return '/plugins/dsh-astra-theme-pack/assets/' + rel;
     }
 
     function defineSkin(spec) {

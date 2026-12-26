@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Theme skins",
-    "description": "Ten DSH Web color skins (four with wallpaper artwork and six palette-only, each with light and dark values) with an optional slow drifting ambient glow; switch them in the companion dsh-workbench, which remembers the choice across reloads."
+    "description": "Ten DSH Web color skins (four with wallpaper artwork and six palette-only, each with light and dark values) with an optional slow drifting ambient glow; switch them in the companion dsh-astra-workbench, which remembers the choice across reloads."
   }
 }

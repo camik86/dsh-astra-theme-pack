@@ -1,8 +1,8 @@
 {
-  "name": "@local/dsh-theme-pack",
-  "version": "0.1.1",
+  "name": "dsh-astra-theme-pack",
+  "version": "0.2.0",
   "type": "module",
-  "description": "十套 DSH Web 配色皮肤（四套带壁纸、六套纯配色，均含明暗配色），可在配套的 dsh-workbench 工作台中切换并开关缓慢漂移的氛围光效，选择会记住。",
+  "description": "十套 DSH Web 配色皮肤（四套带壁纸、六套纯配色，均含明暗配色），可在配套的 dsh-astra-workbench 工作台中切换并开关缓慢漂移的氛围光效，选择会记住。",
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
@@ -35,11 +35,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/camik86/dsh-theme-pack.git"
+    "url": "https://github.com/camik86/dsh-astra-theme-pack.git"
   },
-  "homepage": "https://github.com/camik86/dsh-theme-pack#readme",
+  "homepage": "https://github.com/camik86/dsh-astra-theme-pack#readme",
   "bugs": {
-    "url": "https://github.com/camik86/dsh-theme-pack/issues"
+    "url": "https://github.com/camik86/dsh-astra-theme-pack/issues"
   },
   "keywords": [
     "dsh-plugin",
